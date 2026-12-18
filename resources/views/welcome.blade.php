@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Workshop #HTML-FORM</title>
-
+    <link rel="stylesheet" href="../../public/assets/mystyle.css">
 </head>
 
 <body>
     <h1>Workshop #HTML-FORM</h1>
     <table>
         <tr>
-            <td>ชื่อ &emsp;</td>
+            <td class="col">ชื่อ &emsp;</td>
             <td><input type="text"></td>
         </tr>
         <tr>
