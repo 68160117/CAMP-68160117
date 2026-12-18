@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -68,16 +67,15 @@
         <hr>
 
         <h2>About Me</h2>
-        <p>I'm a lazy girl that enjoys playing Minecraft.</p>
+        <p>I'm a lazy girl that enjoys playing games.</p>
         <p>My Favorite Minecraft Youtuber</p>
         <ul>
-            <li><a href="https://www.youtube.com/@wemmbumc">Wemmbu</a></li>
-            <li><a href="https://www.youtube.com/@saparata">Saparata</a></li>
-            <li><a href="https://www.youtube.com/@Wifies">Wifies</a></li>
+            <li>Minecraft</li>
+            <li>Divinity Original Sin 2</li>
+            <li>Terraria</li>
         </ul>
         <hr>
 
     </main>
-
 </body>
 </html>
