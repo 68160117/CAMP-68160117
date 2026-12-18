@@ -1,83 +1,86 @@
-
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>My Profile</title>
+    <title>Workshop #HTML-FORM</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-        }
-
-        header {
-            background-color: #2d313c;
-            color: white;
-            padding: 16px 32px;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        header h1 {
-            margin: 0;
-        }
-
-        nav {
-            display: flex;
-            gap: 24px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-        }
-
-        main {
-            padding: 32px;
-        }
-
-        .profile {
-            display: flex;
-            align-items: center;
-            gap: 24px;
-        }
-    </style>
 </head>
 
 <body>
+    <h1>Workshop #HTML-FORM</h1>
+    <table>
+        <tr>
+            <td>ชื่อ &emsp;</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>สกุล &emsp;</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>วัน/เดือน/ปี &emsp;</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td>อายุ &emsp;</td>
+            <td><input type="number"></td>
+        </tr>
+        <tr>
+            <td>เพศ &emsp;</td>
+            <td>
+                <form>
+                <input type="radio" id="radio-male" value="male">
+                <label for="radio-male">ชาย</label>
+                <input type="radio" id="radio-female" value="female">
+                <label for="radio-female">หญิง</label>
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td>รูป &emsp;</td>
+            <td><input type="file" name="picture"></td>
+        </tr>
+        <tr>
+            <td>ที่อยู่ &emsp;</td>
+            <td><textarea row="5"></textarea></td>
+        </tr>
+        <tr>
+            <td>สีที่ชอบ &emsp;</td>
+            <td>
+                <select>
+                    <option value="red">แดง</option>
+                    <option value="blue">ฟ้า</option>
+                    <option value="green">เขียว</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>แนวเพลงที่ชอบ &emsp;</td>
+            <td>
+                <form>
+                <input type="radio" id="radio-life" value="life">
+                <label for="radio-life">เพื่อชีวิต</label>
+                <input type="radio" id="radio-pop" value="pop">
+                <label for="radio-pop">ลูกทุ่ง</label>
+                <input type="radio" id="radio-other" value="other">
+                <label for="radio-other">อื่นๆ</label>
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <form>
+                <input type="checkbox" id="checkbox-agree" value="agree">
+                <label for="checkbox-agree">ยินยอมให้เก็บข้อมูล</label>
+                </form>
+            </td>
+        </tr>
+        <tr>
+            <td><input type="Reset" value="Reset"></td>
+            <td><input type="Submit" value="Submit"></td>
+        </tr>
+    </table>
 
-    <header>
-        <h1>My Profile</h1>
-    </header>
-
-    <main>
-
-        <div class="profile">
-            <img src="PenICON.jpg" alt="penguin" width="300">
-
-            <div>
-                <h1>HELLO, My name is Kullapath Niramonpanich.</h1>
-                <p>Burapha University Student</p>
-                <p>รหัสนิสิต 68160117</p>
-            </div>
-        </div>
-
-        <hr>
-
-        <h2>About Me</h2>
-        <p>I'm a lazy girl that enjoys playing Minecraft.</p>
-        <p>My Favorite Minecraft Youtuber</p>
-        <ul>
-            <li><a href="https://www.youtube.com/@wemmbumc">Wemmbu</a></li>
-            <li><a href="https://www.youtube.com/@saparata">Saparata</a></li>
-            <li><a href="https://www.youtube.com/@Wifies">Wifies</a></li>
-        </ul>
-        <hr>
-
-    </main>
 
 </body>
 </html>
