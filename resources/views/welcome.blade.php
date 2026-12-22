@@ -68,7 +68,7 @@
 
         <h2>About Me</h2>
         <p>I'm a lazy girl that enjoys playing games.</p>
-        <p>My Favorite Minecraft Youtuber</p>
+        <p>My Favorite Minecraft Games</p>
         <ul>
             <li>Minecraft</li>
             <li>Divinity Original Sin 2</li>
