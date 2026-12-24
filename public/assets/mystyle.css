@@ -23,7 +23,7 @@ body{
     box-sizing: border-box;
 }
 h1 {
-    color: #334155;
+    color: #6366b2;
     text-align: center;
     font-size: 28px;
     margin-top: 0;
@@ -31,11 +31,16 @@ h1 {
 }
 
 h1:hover {
-    color: #6366b2;
+    color: #4f46a5;
 }
 
 table {
     width: 100%;
+    table-layout: fixed;
+}
+
+tr:first-child td:first-child {
+    width: 30%;
 }
 
 td {
@@ -58,14 +63,15 @@ input[type="date"],
 select,
 textarea {
     width: 100%;
-    padding: 8px 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
+    max-width: 100%;
     box-sizing: border-box;
+    resize: vertical;
 }
 
 input[type="file"] {
     width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 input[type="radio"],
@@ -100,6 +106,15 @@ input[type="reset"]:hover {
 input[type="submit"]:hover {
     background-color: #4f46a5;
 }
-input[type="submit"] {
-    float: right;
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    gap: 10px;
+}
+
+.buttons input {
+    width: 150px;
+    max-width: 48%;
+    box-sizing: border-box;
 }

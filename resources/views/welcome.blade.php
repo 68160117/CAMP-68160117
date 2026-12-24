@@ -94,12 +94,10 @@
                 </tr>
                 
                 <!-- Submit/Reset Button -->
-                <tr>
-                    <div class="buttons">
-                        <td><input type="reset" value="Reset"></td>
-                        <td><input type="submit" value="Submit"></td>
-                    </div>
-                </tr>
+                <div class="buttons">
+                    <td><input type="reset" value="Reset"></td>
+                    <td><input type="submit" value="Submit"></td>
+                </div>
             </table>
 
         </form>
