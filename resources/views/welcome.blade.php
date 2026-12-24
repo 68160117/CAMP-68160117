@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Workshop #HTML-FORM</title>
-    <link rel="stylesheet" href="/assets/mystyle.css">
+    <link rel="stylesheet" href="/assets/mystyle.css"> <!-- ถ้าเปิดในคอมมหาลัยใช้ ../../public/assets/mystyle.css -->
 </head>
 
 <body>
@@ -12,6 +12,7 @@
          <form method="post" enctype="multipart/form-data">
 
             <table>
+                <!-- Name -->
                 <tr>
                     <td>ชื่อ</td>
                     <td><input type="text" name="firstname"></td>
@@ -22,11 +23,13 @@
                     <td><input type="text" name="lastname"></td>
                 </tr>
 
+                <!-- Date -->
                 <tr>
                     <td>วัน/เดือน/ปี</td>
                     <td><input type="date" name="birthday"></td>
                 </tr>
 
+                <!-- Age -->     
                 <tr>
                     <td>อายุ</td>
                     <td><input type="number" name="age"></td>
